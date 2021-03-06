@@ -6,9 +6,8 @@ For this project:
 - **Master** branch is called **Main**
 - **Develop** branch is called **Develop**
 - **Feature** branches will always start with **feature/** ex `feature/add/foo-bar`
-- **Release** branches will always start with **release/** ex `release/v1.0.0` [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
-- **Hotfix** branches will always start with **hotfix/** ex `hotfix/v1.0.1` [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
-
+- **Release** branches will always start with **release/** ex `release/v1.0.0` *
+- **Hotfix** branches will always start with **hotfix/** ex `hotfix/v1.0.1` *
 The overall flow of Gitflow is:
 
 1. A **develop** branch is created from **master**
@@ -18,3 +17,5 @@ The overall flow of Gitflow is:
 5. When the **release** branch is done it is merged into **develop** and **master**
 6. If an issue in **master** is detected a **hotfix** branch is created from **master**
 7. Once the **hotfix** is complete it is merged to both **develop** and **master**
+
+\* [Semantic Versioning](https://semver.org/spec/v2.0.0.html)
