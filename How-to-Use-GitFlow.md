@@ -3,11 +3,13 @@
 [Click Here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) for a link to an article explaining the git flow process. Read this before continuing 
 
 For this project: 
+
 - **Master** branch is called **Main**
 - **Develop** branch is called **Develop**
 - **Feature** branches will always start with **feature/** ex `feature/add/foo-bar`
 - **Release** branches will always start with **release/** ex `release/v1.0.0` *
 - **Hotfix** branches will always start with **hotfix/** ex `hotfix/v1.0.1` *
+
 The overall flow of Gitflow is:
 
 1. A **develop** branch is created from **master**
